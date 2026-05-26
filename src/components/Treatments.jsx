@@ -33,19 +33,19 @@ const services = [
 
 const Treatments = () => {
   return (
-    <section id="servicios" className="scroll-mt-28 bg-[#f4eadf] py-16">
+    <section id="servicios" className="scroll-mt-28 bg-[#fff0f8] py-16">
       <div className="mx-auto max-w-7xl px-4">
         <div className="mb-16 text-center">
-          <span className="text-sm font-bold uppercase tracking-[0.25em] text-[#9b7653]">
+          <span className="text-sm font-bold uppercase tracking-[0.25em] text-[#c1008f]">
             Servicios destacados
           </span>
 
-          <h2 className="mt-3 text-3xl font-extrabold text-[#7a5638] sm:text-4xl">
-            Manicura y pedicura en Getafe
+          <h2 className="mt-3 text-3xl font-extrabold text-[#7a0057] sm:text-4xl">
+            Manicura y pedicura en Villaverde
           </h2>
 
           <p className="mx-auto mt-4 max-w-3xl text-lg text-neutral-600 sm:text-xl">
-            En Lalis Beauty Salon trabajamos para resaltar tu belleza con
+            En Princesas Salón trabajamos para resaltar tu belleza con
             servicios de manicura, pedicura y cuidado estético en un ambiente
             cómodo, cercano y profesional.
           </p>
@@ -55,12 +55,12 @@ const Treatments = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_10px_30px_rgba(122,86,56,0.10)] transition hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(122,86,56,0.18)] sm:flex-row"
+              className="flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_10px_30px_rgba(193,0,143,0.10)] transition hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(193,0,143,0.18)] sm:flex-row"
             >
               <div className="h-56 w-full sm:h-auto sm:w-[40%]">
                 <img
                   src={service.image}
-                  alt={`${service.title} en Getafe - Lalis Beauty Salon`}
+                  alt={`${service.title} en Villaverde - Princesas Salón`}
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
@@ -68,7 +68,7 @@ const Treatments = () => {
 
               <div className="flex w-full flex-col justify-between p-6 sm:w-[60%]">
                 <div>
-                  <h3 className="text-xl font-extrabold text-[#7a5638] sm:text-2xl">
+                  <h3 className="text-xl font-extrabold text-[#7a0057] sm:text-2xl">
                     {service.title}
                   </h3>
 
@@ -80,7 +80,7 @@ const Treatments = () => {
                 <div className="mt-6">
                   <Link
                     to="/tratamientos"
-                    className="inline-flex items-center gap-2 text-base font-semibold text-[#8a6242] transition hover:text-[#5f3f28]"
+                    className="inline-flex items-center gap-2 text-base font-semibold text-[#c1008f] transition hover:text-[#8a005f]"
                   >
                     Más información →
                   </Link>
@@ -97,7 +97,7 @@ const Treatments = () => {
 
           <Link
             to="/tratamientos"
-            className="mt-5 inline-flex items-center rounded-xl bg-[#8a6242] px-8 py-4 text-lg font-bold text-white shadow-lg transition hover:bg-[#6f4e37]"
+            className="mt-5 inline-flex items-center rounded-xl bg-[#c1008f] px-8 py-4 text-lg font-bold text-white shadow-lg transition hover:bg-[#8a005f]"
           >
             Ver todos los servicios
           </Link>

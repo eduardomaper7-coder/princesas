@@ -14,7 +14,9 @@ import Location from './components/Location'
 import ContactSection from './components/ContactSection'
 import Footer from './components/Footer'
 import AllTreatments from './components/AllTreatments'
+
 import Legal from './pages/Legal'
+import BlogCuidarUnas from './pages/BlogCuidarUnas'
 
 const Home = () => (
   <>
@@ -38,13 +40,13 @@ const Home = () => (
 function App() {
   return (
     <main className="bg-white text-black">
-
-      {/* 🔥 ESTO ES LO IMPORTANTE */}
       <ScrollToTop />
 
       <Routes>
+        {/* Página principal */}
         <Route path="/" element={<Home />} />
 
+        {/* Tratamientos */}
         <Route
           path="/tratamientos"
           element={
@@ -56,6 +58,19 @@ function App() {
           }
         />
 
+        {/* Blog SEO Villaverde */}
+        <Route
+          path="/blog/cuidar-unas-villaverde"
+          element={
+            <>
+              <Navbar />
+              <BlogCuidarUnas />
+              <Footer />
+            </>
+          }
+        />
+
+        {/* Legal */}
         <Route
           path="/legal"
           element={
